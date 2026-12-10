@@ -96,8 +96,8 @@ static int32_t accident_lon_e6 = 0;
 static uint8_t accident_location_valid = 0;
 
 /* RTC */
-char date_str[16] = "13/03/2026";
-char time_str[16] = "9:13:00";
+char date_str[16] = "12/12/2026";
+char time_str[16] = "11:13:00";
 
 RTC_TimeTypeDef sTime = {0};
 RTC_DateTypeDef sDate = {0};
